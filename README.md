@@ -1,26 +1,25 @@
-## Siddhardh Kuncha
+# Siddhardh Kuncha
 
-**Generative AI Engineer · Applied AI Engineer · Python Developer**  
-📍 Bengaluru, Karnataka (Open to Relocate) | 📧 [siddhardh5030616@gmail.com](mailto:siddhardh5030616@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/siddhardh-kuncha-441183221) | 🤗 [Hugging Face Portfolio](https://huggingface.co/SIDDHARDHKUNCHA)
+**GenAI Engineer | Python Developer**  
+Bengaluru, India | Open to relocate  
+[siddhardh5030616@gmail.com](mailto:siddhardh5030616@gmail.com) | [LinkedIn](https://www.linkedin.com/in/siddhardh-kuncha-441183221) | [GitHub](https://github.com/siddhardh7899583451) | [Hugging Face](https://huggingface.co/SIDDHARDHKUNCHA)
 
----
+I build Python applications that connect language models and machine learning workflows with useful interfaces. My portfolio includes a Gemini-powered CLI assistant, data analysis projects, and browser-based explainers for machine learning and generative AI concepts.
 
-### Core Technical Stack
+## Selected projects
 
-- **Generative AI & LLMs:** Google GenAI SDK (`google-genai`), Prompt Engineering, Stateful Multi-Turn CLI Assistants, Transformer & Attention Mechanics, Diffusion Models (DDPM/DDIM)
-- **Retrieval & Embeddings:** Semantic Search, Dense Retrieval, Okapi BM25, Hybrid RRF Fusion, ANN Indexing (Flat / HNSW / IVF), Word2Vec / GloVe / FastText
-- **Python & Applied ML:** Python (OOP, Modular Architecture, Exception Handling, `pytest`), PyTorch, TensorFlow / Keras, scikit-learn, pandas, NumPy, RFM & Clustering Pipelines
-- **Web, Data & Deployment:** JavaScript (ES6+), HTML5, CSS3, SQLite / MySQL, Git, GitHub CLI (`gh`), Hugging Face Spaces (Static Deployment)
+- **[CLI Chatbot with Memory](https://github.com/siddhardh7899583451/cli-chatbot-memory)** | Python command-line assistant using the Google GenAI SDK, with multi-turn session context and timestamped JSON conversation exports.
+- **[Emotion Recognition and Music Recommender](https://github.com/siddhardh7899583451/emotion-music-recommender)** | Python application covering face, audio, and text workflows. The linked [static Space](https://huggingface.co/spaces/SIDDHARDHKUNCHA/emotion-based-music-recommender) is a separate text-only demo that uses a local lexicon and music catalogue.
+- **[Customer Segmentation and Behavioral Analytics](https://github.com/siddhardh7899583451/customer-segmentation-ml)** | Python transaction cleaning, RFM feature engineering, clustering, and evaluation, alongside a separate browser dashboard for exploring sample data.
+- **[Expense Tracker CLI](https://github.com/siddhardh7899583451/expense-tracker-python)** | Modular Python CLI with SQLite and CSV storage, expense management, search, summaries, and migration support.
+- **[Prompt Studio](https://github.com/siddhardh7899583451/prompt-studio)** | Browser-based prompt engineering exercises. Scores and feedback are educational heuristics, not live model evaluations.
 
----
+## Areas of focus
 
-### Featured Generative AI & Python Projects
+Python | Google GenAI SDK | FastAPI | scikit-learn | pandas | NumPy | SQL/SQLite | JavaScript | prompt design | embeddings and retrieval | Hugging Face Spaces
 
-- **[cli-chatbot-memory](https://github.com/siddhardh7899583451/cli-chatbot-memory)** — Stateful Python CLI conversational assistant powered by the Google GenAI SDK (`google-genai`), featuring multi-turn session context, environment-based auth, and timestamped UTF-8 JSON transcript archiving
-- **[emotion-music-recommender](https://github.com/siddhardh7899583451/emotion-music-recommender)** — End-to-end facial emotion recognition model and interactive music recommendation pipeline deployed on Hugging Face Spaces
-- **[prompt-studio](https://github.com/siddhardh7899583451/prompt-studio)** — Interactive prompt engineering and structured output experimentation workbench
-- **[Transformer-Studio-Static](https://github.com/siddhardh7899583451/Transformer-Studio-Static)** — Transformer architecture visualizer with 7-step tensor data-flow tracing, BERT/GPT/T5 attention maps, and KV-cache scaling calculator ([Live Space](https://huggingface.co/spaces/SIDDHARDHKUNCHA/Transformer-Studio-Static))
-- **[Semantic-Search-Studio-Static](https://github.com/siddhardh7899583451/Semantic-Search-Studio-Static)** — RAG retrieval explorer comparing Dense, Okapi BM25, and Hybrid RRF fusion across Flat, HNSW, and IVF ANN indexes ([Live Space](https://huggingface.co/spaces/SIDDHARDHKUNCHA/Semantic-Search-Studio-Static))
-- **[Diffusion-Studio-AI](https://github.com/siddhardh7899583451/Diffusion-Studio-AI)** — Interactive diffusion model lab covering forward noising, DDPM/DDIM reverse sampling, and noise schedules ([Live Space](https://huggingface.co/spaces/SIDDHARDHKUNCHA/Diffusion-Studio-AI))
+The Transformer, semantic search, word embedding, PCA, and diffusion portfolio demos are browser-based educational simulations. They make the underlying ideas visible and do not claim to be production inference services.
 
-> 🚀 Explore all **12 live AI/ML demos** on [Hugging Face](https://huggingface.co/SIDDHARDHKUNCHA) or browse all repositories on [GitHub](https://github.com/siddhardh7899583451).
+## Education
+
+**B.Tech, Computer Science and Engineering** | PES University, Bengaluru | 2025
