@@ -23,3 +23,12 @@ The Transformer, semantic search, word embedding, PCA, and diffusion portfolio d
 ## Education
 
 **B.Tech, Computer Science and Engineering** | PES University, Bengaluru | 2025
+
+## Featured project
+
+### 🎮 [QR to Level](https://github.com/siddhardh7899583451/qr-game) · [`Live Demo ↗`](https://siddhardh7899583451.github.io/qr-game/) · `v1.1.0`
+> Deterministic QR-code maze generator and browser arcade game that turns any scanned QR code or text seed into a playable, guaranteed-solvable level.
+
+* **Deterministic Procedural Generation:** Hashes scanned QR payloads via **SHA-256** into a seeded PRNG with **BFS solvability verification**, ensuring identical inputs always produce identical, winnable mazes.
+* **5 Scalable Difficulty Tiers:** Supports **Beginner, Easy, Normal, Hard, and Expert** modes with dynamic hazard scaling, shareable `?seed=&difficulty=` deep links, and per-tier `localStorage` best-time tracking.
+* **Engineering & Quality:** Built with **TypeScript, Phaser, Vite, and jsQR**; hardened with payload sanitization, automated CI/CD to GitHub Pages, **Biome** linting, and **23 Vitest unit tests**.
